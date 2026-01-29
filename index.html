@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>product-catalog</title>
+
+    <script>
+      // Prevent a flash of the wrong theme on first paint (works on GitHub Pages too).
+      (function () {
+        try {
+          const saved = localStorage.getItem('theme');
+          const prefersDark =
+            window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+          const theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {
+          // ignore
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/store/assets/index-dFWYKTEu.js"></script>
+    <link rel="stylesheet" crossorigin href="/store/assets/index-h1HMDlIh.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
