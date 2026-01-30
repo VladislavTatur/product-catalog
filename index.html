@@ -7,7 +7,6 @@
     <title>product-catalog</title>
 
     <script>
-      // Prevent a flash of the wrong theme on first paint (works on GitHub Pages too).
       (function () {
         try {
           const saved = localStorage.getItem('theme');
@@ -17,7 +16,6 @@
           const theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light';
           if (theme === 'dark') document.documentElement.classList.add('dark');
         } catch (e) {
-          // ignore
         }
       })();
     </script>
